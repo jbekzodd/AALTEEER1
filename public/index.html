@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AALTEEER — Kirish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Cormorant+Garamond:ital@1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="board-glow"></div>
+
+<main class="stage">
+  <section class="brandside">
+    <div class="brand-mark">
+      <svg viewBox="0 0 48 48" class="knight-mark" aria-hidden="true">
+        <path d="M14 40 L34 40 L33 34 Q31 30 33 26 Q35 21 30 16 Q28 12 22 10 Q15 9 12 15 Q10 19 13 21 Q11 24 13 26 L12 30 Q11 35 14 40 Z" fill="currentColor"/>
+        <circle cx="26" cy="16" r="1.6" fill="#0F0B08"/>
+      </svg>
+      <span class="brand-eyebrow">AALTEEER</span>
+    </div>
+    <h1 class="brand-title">Har bir&nbsp;yurish<br>o'z hikoyasini yozadi.</h1>
+    <p class="brand-sub">Debyutdan endshpilgacha — ko'nikmalaringiz, uslubingiz va g'alabalaringiz bitta akademiyada birlashadi.</p>
+    <ul class="brand-points">
+      <li><span class="pt-num">01</span> Real vaqtli ko'nikmalar tahlili</li>
+      <li><span class="pt-num">02</span> O'z shaxsiy AI raqibingiz</li>
+      <li><span class="pt-num">03</span> Ovozli va ko'zsiz shaxmat rejimi</li>
+    </ul>
+  </section>
+
+  <section class="card" id="card">
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="login" role="tab" aria-selected="true">Kirish</button>
+      <button class="tab" data-tab="register" role="tab" aria-selected="false">Ro'yxatdan o'tish</button>
+    </div>
+
+    <div id="alert" class="alert" hidden></div>
+
+    <form id="loginForm" class="panel active" autocomplete="on">
+      <label class="field">
+        <span>Username</span>
+        <input type="text" name="username" required minlength="3" autocomplete="username" placeholder="masalan: bekzod_coach">
+      </label>
+      <label class="field">
+        <span>Parol</span>
+        <input type="password" name="password" required minlength="6" autocomplete="current-password" placeholder="••••••••">
+      </label>
+      <button type="submit" class="btn-primary">Kirish</button>
+    </form>
+
+    <form id="registerForm" class="panel" autocomplete="on">
+      <label class="field">
+        <span>Ismingiz</span>
+        <input type="text" name="displayName" required placeholder="Ism Familiya">
+      </label>
+      <label class="field">
+        <span>Username</span>
+        <input type="text" name="username" required minlength="3" autocomplete="username" placeholder="kamida 3 ta belgi">
+      </label>
+      <label class="field">
+        <span>Parol</span>
+        <input type="password" name="password" required minlength="6" autocomplete="new-password" placeholder="kamida 6 ta belgi">
+      </label>
+      <button type="submit" class="btn-primary">Ro'yxatdan o'tish</button>
+    </form>
+
+    <div class="divider"><span>yoki</span></div>
+
+    <div class="alt-methods">
+      <button id="telegramBtn" class="btn-alt btn-telegram" type="button">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 2.7 11.7c-1.3.5-1.3 1.2-.2 1.6l4.9 1.5 1.9 5.8c.2.6.4.9.9.9.4 0 .6-.2.9-.5l2.1-2 4.4 3.2c.8.5 1.4.2 1.6-.7l2.9-13.6c.3-1.2-.4-1.7-1.2-1.4Zm-11.6 9.6-1.1 4-.6-3.5 8.7-7.8c.4-.3-.1-.5-.5-.2l-10.5 6.6-4.5-1.4 15.3-5.9-6.8 8.2Z"/></svg>
+        Telegram orqali kirish
+      </button>
+      <div id="googleBtn" class="google-btn-slot"></div>
+    </div>
+
+    <p class="fineprint">Kirish orqali siz Akademiya <a href="#" onclick="return false;">foydalanish shartlari</a>ga rozilik bildirasiz.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
